@@ -1,0 +1,28 @@
+{
+  "Warehouse": {
+    "Central Market": 4,
+    "Tech Park": 7,
+    "City Hospital": 5
+  },
+  "Central Market": {
+    "Warehouse": 4,
+    "Tech Park": 2,
+    "Green Avenue": 6,
+    "City Hospital": 3
+  },
+  "Tech Park": {
+    "Warehouse": 7,
+    "Central Market": 2,
+    "Green Avenue": 4
+  },
+  "City Hospital": {
+    "Warehouse": 5,
+    "Central Market": 3,
+    "Green Avenue": 5
+  },
+  "Green Avenue": {
+    "Central Market": 6,
+    "Tech Park": 4,
+    "City Hospital": 5
+  }
+}

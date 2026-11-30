@@ -1,0 +1,7 @@
+Execution evidence instructions:
+1. Open a terminal in the mini-courier-planner folder.
+2. Run: python main.py
+3. Capture a screenshot showing the console output.
+4. Run: python -m unittest discover -s tests -v
+5. Capture a screenshot showing all tests passing.
+6. Open docs/runtime_chart.png for the runtime chart.
